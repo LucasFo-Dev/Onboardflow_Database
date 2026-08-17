@@ -1,0 +1,163 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="52F83127-341E-DFDF-7A66-712003BC6227" name="USUARIO">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>1ABB2D26-8087-B691-BB4F-8BA1543396D0</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="USUARIO_ID" id="6A6BCCA7-7B0A-D42B-741B-4F4D4A623FF3">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>E8FFA174-D979-BB94-CD30-DD09E7C3DB8B</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>90519032-DDD1-58EE-7900-6AC0AA4E607A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementGenerateAlways>true</autoIncrementGenerateAlways>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="NOME" id="205DB690-A626-49F3-4BC9-D899F8F72B9A">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>F021563A-8B6F-E492-8C86-1D169E08A340</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>E0AD4ADF-70DC-A90B-0946-61A977BB5BFE</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="EMAIL" id="372B5D2F-A6B0-ECCD-16D6-0E07BB7B34F6">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>47766F22-D022-53B3-BA61-500AAE5A17B5</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>E0AD4ADF-70DC-A90B-0946-61A977BB5BFE</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CARGO" id="95085361-F98F-48A9-FA4D-7A8F800CEAF0">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>7A1BAED2-7A2B-A269-060F-ABBC87507C0D</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>8DF3CF81-03BA-7A15-BC69-E86A6B9C2682</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="AREA" id="5F2B1CE9-696B-4BEF-9DCA-4113724E1B01">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>9DF9EC9C-5913-A59D-D0EB-C516B77A41EB</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>8DF3CF81-03BA-7A15-BC69-E86A6B9C2682</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DATA_ADMISSAO" id="0E2C4B69-8914-B552-A14F-7D2B30727B69">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>F2135714-3AA1-9A93-33DE-4745ED47A010</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>B5B760B8-890A-2173-93B8-E262ABFBA591</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TIPO_USUARIO" id="A2E34A12-4251-9EBF-B531-CC6741469D52">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>D8BF5835-997B-9D66-891B-7C6378FC1A5F</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>883C63DB-5130-2957-FF32-735673CF422E</domain>
+<defaultValue>&apos;COLABORADOR&apos;</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="STATUS" id="55833469-EE44-C121-B429-E6CFA8BFECD4">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>F305A72F-0C16-8D13-3258-064C51F1DC15</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>883C63DB-5130-2957-FF32-735673CF422E</domain>
+<defaultValue>&apos;ATIVO&apos;</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A96ADE0E-FC02-5FCA-112E-8ECA0C0479B5" name="PK_USUARIO">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>F385BC49-E096-310D-03D9-FAB2D98E258A</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6A6BCCA7-7B0A-D42B-741B-4F4D4A623FF3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2636C0DF-50B3-FCDE-7924-7271BB764975" name="UK_USUARIO_EMAIL">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>908114B2-442D-47E9-E369-AF6DC33C8209</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="372B5D2F-A6B0-ECCD-16D6-0E07BB7B34F6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_USUARIO_STATUS" directorySegmentName="seg_0" id="341E2A89-6E40-C137-5C97-916C2E94D108">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>5A7B4C92-0493-6E74-867B-C262A44F406F</importedID>
+<rule><![CDATA[STATUS IN ('ATIVO','INATIVO')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_USUARIO_TIPO" directorySegmentName="seg_0" id="ADF916C5-80CF-3653-A586-582932D7FA7A">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>2E83B916-4925-1F1F-6E9A-B7E1BB170D0A</importedID>
+<rule><![CDATA[TIPO_USUARIO IN ('GESTOR','COLABORADOR','BUDDY','ADMIN')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

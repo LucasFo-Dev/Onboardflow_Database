@@ -1,0 +1,15 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<relationalModel class="oracle.dbtools.crest.model.design.relational.RelationalDesign" name="Relational_1" id="6FDFC59F-0BED-7755-E33A-EE4D08699F88" mainViewID="88417F29-E83A-4195-B8F2-EAD7662F6CDB">
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:38:34 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+<selectedRDBMSSite>01F6E6D1-21D0-CFBD-ABDD-3988D1813575</selectedRDBMSSite>
+<importDDLFileStamps>
+<importDDLFileStamp class="oracle.dbtools.crest.imports.DDLFileStamp">
+<fileName>OnboardFlow_Schema.sql</fileName>
+<pathName>C:\Users\lucas\ProjetosLinkedIn\2SIS\DataModeler\OnboardFlow\sql</pathName>
+<dbType>17</dbType>
+</importDDLFileStamp>
+</importDDLFileStamps>
+</relationalModel>

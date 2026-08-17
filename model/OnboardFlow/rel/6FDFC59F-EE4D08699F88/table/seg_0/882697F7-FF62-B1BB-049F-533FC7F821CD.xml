@@ -1,0 +1,92 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="882697F7-FF62-B1BB-049F-533FC7F821CD" name="DOCUMENTO_INTERNO">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>D8117EB4-3F31-C33C-C3A0-7C5F5CDE0C25</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="DOCUMENTO_ID" id="A31B1082-A03D-14BE-EE47-4BBB226B2549">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>C53CD33A-588A-83E9-B418-C4491252FE0E</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>90519032-DDD1-58EE-7900-6AC0AA4E607A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementGenerateAlways>true</autoIncrementGenerateAlways>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="TITULO" id="E4CAD89A-5137-E841-6947-E1F04301F27C">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>003D1F66-B8EF-CCD4-C66B-45BDD94AD1C4</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>4B9B421D-BC8F-3C0E-815A-7B442158DE7C</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CATEGORIA" id="AACA0667-EA4D-3433-3AC2-9ED876369647">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>1F7858C2-C6AA-AE72-D6FA-6FA33E4AAD3A</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>E7ECAC0E-0461-4054-B381-EB3A4C97267D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="URL_DOCUMENTO" id="0E2CBF61-BAB5-A2CE-C74F-AE27EEB2616F">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>0F12E2BD-4ED8-3695-CF2F-37339AD037E3</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>9C5438D8-642A-5DE4-32E3-890E185125B6</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="5ECF6CC3-BB8A-F165-F0C9-DD6FDDD3BF6D" name="PK_DOCUMENTO">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>17C544A5-604C-76CA-DC4E-F0D9B5374ED9</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A31B1082-A03D-14BE-EE47-4BBB226B2549"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_DOCUMENTO_CATEGORIA" directorySegmentName="seg_0" id="64766836-4C06-CAFA-61C7-2C866F9A289C">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>C1F83EBF-30F2-4D4D-AC08-6B6EEC27F036</importedID>
+<rule><![CDATA[CATEGORIA IN ('RH','TI','CULTURA','OUTROS')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

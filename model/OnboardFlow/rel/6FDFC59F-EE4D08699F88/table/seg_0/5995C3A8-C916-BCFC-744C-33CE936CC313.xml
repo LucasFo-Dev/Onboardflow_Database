@@ -1,0 +1,177 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5995C3A8-C916-BCFC-744C-33CE936CC313" name="ETAPA_TRILHA">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>09B4F58D-CE53-0006-715B-6B8B2FF4A69E</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ETAPA_ID" id="3272BB6E-72A6-325A-14AD-58756602E747">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>C433B864-0048-3FE6-D374-D656C82A3AEB</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>90519032-DDD1-58EE-7900-6AC0AA4E607A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementGenerateAlways>true</autoIncrementGenerateAlways>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="TRILHA_ID" id="BF6FED26-39A0-3CED-BCAF-94EEC2137591">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>F8A1189C-14BC-F976-4A43-D88645F7D006</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>90519032-DDD1-58EE-7900-6AC0AA4E607A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="77173571-07B2-F89D-B431-9645988E7D5D" referredColumn="84700C3F-F572-3628-5970-21234EBE2048"/>
+</associations>
+</Column>
+<Column name="TITULO_ETAPA" id="C1879D19-47E4-3CBD-24E9-0D432B0C40C3">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>7ADFCF14-D120-88CB-9E4A-80E8B5E75274</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>4B9B421D-BC8F-3C0E-815A-7B442158DE7C</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DESCRICAO" id="69B4A988-E20B-94D7-DA13-9E9EC0A5FF6C">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>D022D7AF-0E1C-0C78-4A05-CD6569931011</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>8BFCF4DA-AF22-3628-FF62-20327E2B0780</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ORDEM" id="711DDF00-5A3A-D789-E1B0-916A197A2603">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>6C399AB0-0057-6FE0-751C-3A92FD4E1C85</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>90519032-DDD1-58EE-7900-6AC0AA4E607A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TIPO_CONTEUDO" id="585411C7-63CE-00DC-D24C-42B52F3FE49C">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>4A7F8B6C-9ABF-E5A1-5503-EA84EA38CFC0</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>883C63DB-5130-2957-FF32-735673CF422E</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="URL_CONTEUDO" id="3E05AB25-D747-1272-E907-EBDD5E2EBB35">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>A16861D6-90B4-C83E-3CAA-E5970F26D5A1</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>9C5438D8-642A-5DE4-32E3-890E185125B6</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PRAZO_DIAS" id="ED4863D4-FA04-1471-A3BF-4B593ABFDE2D">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>75D0F802-49FF-C99B-245E-0E9514770111</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>90519032-DDD1-58EE-7900-6AC0AA4E607A</domain>
+<defaultValue>7</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="79ABBBB6-E717-D0D4-61F7-7E952144581B" name="PK_ETAPA">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>DB5EAFF7-86F9-BF49-A1E1-2230A7F3D944</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3272BB6E-72A6-325A-14AD-58756602E747"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="933602E9-D64F-B227-74DF-8624C9252CBB" name="UK_ETAPA_TRILHA_ORDEM">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>2005AD97-001F-040A-24B3-8410551A9F13</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BF6FED26-39A0-3CED-BCAF-94EEC2137591"/>
+<colUsage columnID="711DDF00-5A3A-D789-E1B0-916A197A2603"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F6112A8F-09F6-A1E2-3443-EFBFF491B51D" name="FK_ETAPA_TRILHA_TRILHA">
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BF6FED26-39A0-3CED-BCAF-94EEC2137591"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_ETAPA_ORDEM" directorySegmentName="seg_0" id="15032DA4-D6DC-A5BE-C80C-14C312266CBB">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>430EA27E-C5C8-AFB9-FBA5-2C74CB010261</importedID>
+<rule><![CDATA[ORDEM > 0]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_ETAPA_TIPO" directorySegmentName="seg_0" id="AF808134-8A6A-7D3F-DA13-45110113956C">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>4ADED28B-A898-4EC6-6570-06D695F15F8F</importedID>
+<rule><![CDATA[TIPO_CONTEUDO IN ('VIDEO','PDF','LINK','TEXTO')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

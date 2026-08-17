@@ -1,0 +1,143 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F0E357F5-62C0-EE41-56C9-F6839C5A43A2" name="PROGRESSO_ETAPA">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>8F4E2FEB-4061-7BD6-07A3-B94F7A1BE334</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="PROGRESSO_ID" id="7769AEE9-33DE-FF41-AC65-635E43572066">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>FF705CA7-EAB3-9935-E002-28CC15848924</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>90519032-DDD1-58EE-7900-6AC0AA4E607A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementGenerateAlways>true</autoIncrementGenerateAlways>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="ATRIBUICAO_ID" id="6F43EBB7-179D-0FDD-0B83-CF4959018916">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>72B1144B-06CA-A748-F4A3-73103C2121F7</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>90519032-DDD1-58EE-7900-6AC0AA4E607A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="BB6AABCD-EB2D-185E-3149-A1ECB4DF8DBE" referredColumn="336F4206-D6AF-0D86-3056-F7188E9B5387"/>
+</associations>
+</Column>
+<Column name="ETAPA_ID" id="2371CB4C-F841-18EE-8458-08A144ACF40D">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>F216BBF3-CC97-80D2-ACBD-EEE2317E2E8A</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>90519032-DDD1-58EE-7900-6AC0AA4E607A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4A74EAA6-3942-BAC7-52AF-DA89FB95060E" referredColumn="3272BB6E-72A6-325A-14AD-58756602E747"/>
+</associations>
+</Column>
+<Column name="CONCLUIDO" id="033E0D72-79C6-6CA3-2F22-74A70EE5AB22">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>8A307987-C74F-5F3A-DDEC-BA3739C50103</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<domain>2A142F2D-E528-F3B9-1784-9D4F37B3C3EB</domain>
+<defaultValue>&apos;N&apos;</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DATA_CONCLUSAO" id="F2EEB9C7-07DF-41D2-5583-1237F1C6B62B">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>8535CED3-44D6-3728-8AC8-FA8CE0D9414F</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>B5B760B8-890A-2173-93B8-E262ABFBA591</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="CE0CCC59-84B7-A220-6863-EA5DE59637F5" name="PK_PROGRESSO">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>C8E54DC4-B5E0-CDBE-C57D-FB47AE07F53B</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7769AEE9-33DE-FF41-AC65-635E43572066"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0C56D061-4B88-9420-7D53-C18487E5335A" name="UK_PROGRESSO_UNIQUE">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>0337A772-819C-C1B6-99FF-457C1EBE7EFE</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6F43EBB7-179D-0FDD-0B83-CF4959018916"/>
+<colUsage columnID="2371CB4C-F841-18EE-8458-08A144ACF40D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A2085BB8-B3DD-8771-5863-7FE132D27CB5" name="FK_PROGRESSO_ATRIBUICAO">
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6F43EBB7-179D-0FDD-0B83-CF4959018916"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6CEE7B90-9960-A734-B0DA-43F1CD45F6E7" name="FK_PROGRESSO_ETAPA">
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2371CB4C-F841-18EE-8458-08A144ACF40D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_PROGRESSO_CONCLUIDO" directorySegmentName="seg_0" id="EDEB4F9D-3EF1-7392-C123-6430984F85C2">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>2730532D-1A11-08A3-9527-360D99BAAEC5</importedID>
+<rule><![CDATA[CONCLUIDO IN ('S','N')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

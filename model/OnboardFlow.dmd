@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="OnboardFlow" id="EE79933C-7064-045D-25A9-8BF27501157B" version="3.5">
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:38:26 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>EE79933C-7064-045D-25A9-8BF27501157B</designId>
+<usedDesignStorageDescriptors>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="6B96A21E-303A-DE9C-BEBF-ACBA8D88FCBE">
+<designStoragePath>C:\OnboardFlow_Schema</designStoragePath>
+</designDescr>
+</usedDesignStorageDescriptors>
+</OSDM_Design>

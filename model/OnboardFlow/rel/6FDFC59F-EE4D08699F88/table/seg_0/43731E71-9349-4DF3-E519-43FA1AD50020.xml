@@ -1,0 +1,117 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="43731E71-9349-4DF3-E519-43FA1AD50020" name="PERGUNTA">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>506AA7B4-9A20-BD84-A09E-A8F8EA65EDEB</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="PERGUNTA_ID" id="5B356C84-DB40-6BB1-B945-E9D8C36A79D3">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>CC4AF549-D809-EB01-05F0-DF19798A4218</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>90519032-DDD1-58EE-7900-6AC0AA4E607A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementGenerateAlways>true</autoIncrementGenerateAlways>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="QUESTIONARIO_ID" id="AE4C7C95-7C7B-AD6E-4D5B-175133909039">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>CA71D9ED-1A31-69A3-F9AA-422D8B628D59</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>90519032-DDD1-58EE-7900-6AC0AA4E607A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C8D5CA97-99A4-1353-28B3-FA24CC5BEB05" referredColumn="79E0C985-4CB3-CF30-AD59-C6F0476B0E0A"/>
+</associations>
+</Column>
+<Column name="TEXTO" id="3DF6D5FA-EE79-BE82-73C4-71837DD0895D">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>999F075F-4153-D389-70DA-5EFBCC8A4B46</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>9C5438D8-642A-5DE4-32E3-890E185125B6</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TIPO_PERGUNTA" id="CC8CF63C-C2D0-FDDD-C71D-3252C6620212">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>513E0681-33EA-1EB0-E873-C35FF7DB10EA</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>2CEB8270-E91A-EEC4-4939-35CD2D392696</domain>
+<defaultValue>&apos;TEXTO&apos;</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ORDEM" id="D4E9CB47-7B4C-09EC-B866-35E4DA24BC74">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>52975E22-CE4C-4C7B-A7F3-C7DCAEB88BD6</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>90519032-DDD1-58EE-7900-6AC0AA4E607A</domain>
+<defaultValue>1</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B9DCBFCA-B6EC-CEF1-4E5E-9A87496394C6" name="PK_PERGUNTA">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>06E83E7B-718E-78B4-3D6F-5F0DF79D210A</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5B356C84-DB40-6BB1-B945-E9D8C36A79D3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1E28D630-EE2E-F69E-41BD-0B09FBEB16CE" name="FK_PERGUNTA_QUESTIONARIO">
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AE4C7C95-7C7B-AD6E-4D5B-175133909039"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_PERGUNTA_TIPO" directorySegmentName="seg_0" id="24A59AE9-5773-B32A-E0F2-EA2DB4234C45">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>0CAEE3B1-3C10-610F-542E-40A9C3C8849D</importedID>
+<rule><![CDATA[TIPO_PERGUNTA IN ('MULTIPLA_ESCOLHA','NPS','TEXTO')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

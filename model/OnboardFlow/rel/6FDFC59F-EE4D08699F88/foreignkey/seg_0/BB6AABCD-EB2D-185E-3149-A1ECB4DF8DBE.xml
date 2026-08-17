@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="BB6AABCD-EB2D-185E-3149-A1ECB4DF8DBE" containerWithKeyObject="F0E357F5-62C0-EE41-56C9-F6839C5A43A2" localFKIndex="A2085BB8-B3DD-8771-5863-7FE132D27CB5" name="FK_PROGRESSO_ATRIBUICAO">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>A829BB98-2153-62BF-E9BD-F37FA95A06BF</importedID>
+<referredTableLongName>ATRIBUICAO_TRILHA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>131744AF-EC3E-CC31-C211-EA6BD1313617</referredTableID>
+<keyObject>912AB4F9-9E8E-24B3-561F-385207FC1C78</keyObject>
+<referredKeyID>912AB4F9-9E8E-24B3-561F-385207FC1C78</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ATRIBUICAO_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

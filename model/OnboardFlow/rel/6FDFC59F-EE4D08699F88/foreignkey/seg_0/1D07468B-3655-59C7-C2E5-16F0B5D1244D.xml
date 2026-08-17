@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="1D07468B-3655-59C7-C2E5-16F0B5D1244D" containerWithKeyObject="9B8D7E10-E920-C205-4B9D-F0D42885B1AB" localFKIndex="2622589B-FD38-BF0F-42E3-2DCC1D5B4EA3" name="FK_ORG_GESTOR">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>CF0FB3E7-F5C0-5D7E-5AFD-89337D74DFF8</importedID>
+<referredTableLongName>USUARIO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>52F83127-341E-DFDF-7A66-712003BC6227</referredTableID>
+<keyObject>A96ADE0E-FC02-5FCA-112E-8ECA0C0479B5</keyObject>
+<referredKeyID>A96ADE0E-FC02-5FCA-112E-8ECA0C0479B5</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>USUARIO_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

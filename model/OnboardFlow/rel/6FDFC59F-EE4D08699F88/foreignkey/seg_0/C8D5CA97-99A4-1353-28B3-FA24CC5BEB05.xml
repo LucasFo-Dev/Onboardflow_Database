@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="C8D5CA97-99A4-1353-28B3-FA24CC5BEB05" containerWithKeyObject="43731E71-9349-4DF3-E519-43FA1AD50020" localFKIndex="1E28D630-EE2E-F69E-41BD-0B09FBEB16CE" name="FK_PERGUNTA_QUESTIONARIO">
+<sourceDDLFile>OnboardFlow_Schema.sql</sourceDDLFile>
+<createdBy>lucas</createdBy>
+<createdTime>2026-08-17 02:39:19 UTC</createdTime>
+<ownerDesignName>OnboardFlow</ownerDesignName>
+<importedID>E466918C-6C6D-D703-D1D8-40E91B632EFA</importedID>
+<referredTableLongName>QUESTIONARIO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>00D2BCA8-0B08-5B4D-0FB3-CFF6BD20F5AB</referredTableID>
+<keyObject>40189A0D-370A-160B-0CC7-855983990ACB</keyObject>
+<referredKeyID>40189A0D-370A-160B-0CC7-855983990ACB</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>QUESTIONARIO_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>
